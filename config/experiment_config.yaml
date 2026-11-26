@@ -1,0 +1,6 @@
+experiment:
+  test_size: 0.15
+  validation_size: 0.15
+  cv_folds: 5
+  tensorboard: "outputs/logs"
+  seed: 42

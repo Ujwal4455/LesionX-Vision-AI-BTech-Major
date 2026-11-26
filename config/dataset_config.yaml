@@ -1,0 +1,10 @@
+dataset:
+  name: "SLICE-3D"
+  root: "data/raw"
+  google_drive_root: null
+  image_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]
+  patient_id_candidates: ["patient_id", "patient", "subject_id", "patientId"]
+  lesion_id_candidates: ["lesion_id", "lesion", "lesionId"]
+  image_id_candidates: ["image_id", "image", "filename", "file_name", "path"]
+  diagnosis_candidates: ["diagnosis", "label", "diagnostic", "target"]
+  location_candidates: ["anatomical_location", "location", "body_site", "site"]

@@ -1,0 +1,12 @@
+project:
+  name: "LesionX Vision AI"
+  seed: 42
+
+paths:
+  data_root: "data/raw"
+  metadata_root: "data/metadata"
+  processed_root: "data/processed"
+  embeddings_root: "data/embeddings"
+  splits_root: "data/splits"
+  checkpoint_root: "models/checkpoints"
+  output_root: "outputs"
